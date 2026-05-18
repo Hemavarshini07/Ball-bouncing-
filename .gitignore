@@ -1,0 +1,8 @@
+# Manim temp files and video chunks
+**/partial_movie_files/
+__pycache__/
+*.pyc
+
+# Local system files
+.DS_Store
+Thumbs.db
